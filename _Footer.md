@@ -1,1 +1,5 @@
-Footer
+_**CriptoLab – Alla scoperta della crittografia**_ è stato un laboratorio extracurricolare di 30 ore rivolto ad un gruppo di studenti dell’IISS Majorana di Martina Franca (TA) e realizzato nel corso dell’anno scolastico 2024/25 nell’ambito del progetto SySTEM – Let’s bridge the gap. Il percorso è stato strutturato in moduli teorico-pratici, iniziando dall’analisi dei cifrari storici e giungendo agli algoritmi
+di cifratura moderni. 
+Attraverso progressive esercitazioni in Python e l’adozione di metodologie didattiche attive, gli studenti hanno potenziato competenze logico-computazionali e acquisito consapevolezza sui meccanismi di protezione dei dati. L’esperienza ha inoltre valorizzato l’approccio
+scientifico all’informatica, favorendo l’integrazione tra teoria, sperimentazione e riflessione critica.
+Le attività finali hanno rivelato una crescente autonomia nella progettazione di algoritmi crittografici e un rinnovato entusiasmo verso le discipline STEM, suggerendo l’efficacia e la scalabilit` a del seguente percorso in contesti didattici differenti.
