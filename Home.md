@@ -3,3 +3,5 @@ di cifratura moderni.
 Attraverso progressive esercitazioni in Python e l’adozione di metodologie didattiche attive, gli studenti hanno potenziato competenze logico-computazionali e acquisito consapevolezza sui meccanismi di protezione dei dati. L’esperienza ha inoltre valorizzato l’approccio
 scientifico all’informatica, favorendo l’integrazione tra teoria, sperimentazione e riflessione critica.
 Le attività finali hanno rivelato una crescente autonomia nella progettazione di algoritmi crittografici e un rinnovato entusiasmo verso le discipline STEM, suggerendo l’efficacia e la scalabilit` a del seguente percorso in contesti didattici differenti.
+
+Il presente lavoro si collega al contributo ["CriptoLab… alla scoperta della crittografia. Dalla teoria degli algoritmi al coding crittografico"](#), realizzato da Francesco Paolo Caforio - docente di Informatica presso l'IISS Majorana, Martina Franca, TA - e presentato alla III Edizione del Convegno Italiano della Didattica dell'Informatica ([ITADINFO2025](https://www.itadinfo.it), 3-5 ottobre 2025, Salerno).
