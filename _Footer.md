@@ -1,1 +1,1 @@
-**ITADINFO 2025** Relazione a cura di _Francesco Paolo Caforio_, IISS Majorana Martina Franca TA
+**ITADINFO 2025** | Relazione a cura di _Francesco Paolo Caforio_, IISS Majorana Martina Franca TA
